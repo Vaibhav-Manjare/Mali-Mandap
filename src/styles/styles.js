@@ -1,0 +1,221 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  // --- General Styles ---
+  container: {
+    flex: 1,
+    backgroundColor: '#F9FAFB',
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: 'bold',
+    color: '#111827',
+  },
+  subtitle: {
+    fontSize: 16,
+    color: '#4B5563',
+    marginBottom: 24,
+  },
+  button: {
+    width: '90%',
+    alignSelf: 'center',
+    backgroundColor: '#3B82F6',
+    paddingVertical: 14,
+    borderRadius: 25,
+    marginTop: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  buttonDisabled: {
+    backgroundColor: '#93C5FD',
+  },
+  buttonText: {
+    color: '#FFFFFF',
+    fontSize: 16,
+    fontWeight: 'bold',
+  },
+  pickerContainer: {
+    borderWidth: 1,
+    borderColor: '#D1D5DB',
+    borderRadius: 8,
+    height: 50,
+    justifyContent: 'center',
+    backgroundColor: '#FFFFFF',
+    marginVertical: 8,
+    marginHorizontal: 20,
+  },
+  picker: {
+    width: '100%',
+    height: '100%',
+    color: '#111827',
+  },
+  // --- Login Screen Styles ---
+  scrollContainer: {
+    flexGrow: 1,
+    justifyContent: 'center',
+    padding: 20,
+  },
+  logo: {
+    width: 60,
+    height: 60,
+    alignSelf: 'flex-start',
+    marginBottom: 16,
+  },
+  label: {
+    fontSize: 16,
+    fontWeight: '600',
+    color: '#111827',
+    marginBottom: 8,
+    marginTop: 12,
+  },
+  input: {
+    width: '100%',
+    height: 50,
+    borderWidth: 1,
+    borderColor: '#D1D5DB',
+    borderRadius: 25,
+    backgroundColor: '#FFFFFF',
+    paddingHorizontal: 20,
+    fontSize: 16,
+    color: '#111827',
+  },
+  inputError: {
+    borderColor: '#EF4444',
+  },
+  errorText: {
+    color: '#EF4444',
+    fontSize: 12,
+    marginTop: 4,
+    marginLeft: 8,
+  },
+  serverError: {
+      backgroundColor: '#FEE2E2',
+      color: '#B91C1C',
+      padding: 12,
+      borderRadius: 8,
+      textAlign: 'center',
+      marginBottom: 16,
+      fontSize: 14,
+  },
+  // --- Home Screen Styles ---
+  homeContent: {
+      flex: 1,
+      justifyContent: 'center',
+      alignItems: 'center',
+      padding: 20,
+  },
+  infoBox: {
+      backgroundColor: '#FFFFFF',
+      padding: 20,
+      borderRadius: 12,
+      shadowColor: '#000',
+      shadowOffset: { width: 0, height: 2 },
+      shadowOpacity: 0.1,
+      shadowRadius: 8,
+      elevation: 5,
+      marginVertical: 20,
+      width: '100%',
+  },
+  infoText: {
+      fontSize: 18,
+      color: '#374151',
+      marginVertical: 4,
+  },
+  logoutButton: {
+      backgroundColor: '#EF4444', // A red color for logout
+  },
+  // --- Add Attendance Screen Styles ---
+  header: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    paddingVertical: 15,
+    backgroundColor: '#FFFFFF',
+    borderBottomWidth: 1,
+    borderBottomColor: '#E5E7EB',
+  },
+  closeButton: {
+    fontSize: 16,
+    color: '#3B82F6',
+    fontWeight: '600',
+  },
+  formContainer: {
+    paddingBottom: 10,
+  },
+  datePickerButton: {
+    backgroundColor: '#FFFFFF',
+    borderWidth: 1,
+    borderColor: '#D1D5DB',
+    padding: 12,
+    borderRadius: 8,
+    alignItems: 'center',
+    marginHorizontal: 20,
+    marginTop: 20,
+  },
+  employeeTableHeader: {
+    flexDirection: 'row',
+    paddingHorizontal: 5,
+    paddingVertical: 12,
+    backgroundColor: '#F3F4F6',
+    borderBottomWidth: 1,
+    borderTopWidth: 1,
+    borderColor: '#E5E7EB',
+    alignItems: 'center',
+  },
+  employeeCellHeader: {
+    flex: 1,
+    fontWeight: 'bold',
+    fontSize: 12,
+    textAlign: 'center',
+  },
+   employeeCellHeaderName: {
+    flex: 2,
+    fontWeight: 'bold',
+    fontSize: 12,
+    marginLeft: 5,
+  },
+  employeeCellHeaderId: {
+    width: 40,
+    fontWeight: 'bold',
+    fontSize: 12,
+    textAlign: 'center',
+  },
+  employeeRow: {
+    flexDirection: 'row',
+    paddingHorizontal: 5,
+    paddingVertical: 15,
+    borderBottomWidth: 1,
+    borderColor: '#E5E7EB',
+    alignItems: 'center',
+    backgroundColor: '#FFFFFF',
+  },
+  employeeCell: {
+    flex: 1,
+    fontSize: 12,
+    textAlign: 'center',
+  },
+  employeeCellName: {
+    flex: 2,
+    fontSize: 12,
+    marginLeft: 5,
+  },
+  employeeCellId: {
+    width: 40,
+    fontSize: 12,
+    textAlign: 'center',
+  },
+  existingAttendanceText: {
+    fontSize: 11,
+    color: '#6B7280',
+  },
+  emptyListText: {
+    textAlign: 'center',
+    marginTop: 50,
+    fontSize: 16,
+    color: '#6B7280',
+  },
+  checkbox: {
+    marginHorizontal: 5,
+  },
+});
